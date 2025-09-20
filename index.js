@@ -9,9 +9,9 @@ function increment() {
 
 function save() {
     let countStr = count + " - "
-    saveEl.textContenttStr
-    countEl.textContent = 0
+    saveEl.textContent += countStr
     count = 0
+    countEl.innerText = count
 }
 
 console.log("Let's count people on the subway!")
